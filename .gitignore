@@ -1,0 +1,17 @@
+__pycache__/
+# study data and slides never belong in this public repository
+data/*
+!data/README.md
+!data/template.csv
+!data/results.json
+*.svs
+*.ndpi
+*.mrxs
+*.scn
+*.czi
+*.tif
+*.tiff
+*.dcm
+*.xlsx
+*.xls
+*.sav
